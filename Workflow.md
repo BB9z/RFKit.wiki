@@ -1,6 +1,6 @@
 
 
-## Release workflow
+## Release
 
 ### Minor version
 
