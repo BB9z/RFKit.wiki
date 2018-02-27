@@ -8,7 +8,6 @@ File needs update
 
 ```
 RFKit.podspec
-RFKit.m RFKitVersionNumber
 UnitTest
 ```
 
