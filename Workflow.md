@@ -16,3 +16,10 @@ UnitTest
 ```
 RFKit.h RFKit_h
 ```
+
+Check master branch:
+
+* Spec
+  * pod_target_xcconfig is empty.
+  * source
+* CI config, pod lint with no warning.
