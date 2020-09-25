@@ -9,6 +9,7 @@ File needs update
 ```
 RFKit.podspec
 UnitTest
+CURRENT_PROJECT_VERSION and MARKETING_VERSION
 ```
 
 ### Major version
